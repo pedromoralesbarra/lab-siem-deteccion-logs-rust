@@ -42,7 +42,7 @@ jobs:
           cargo run -- datos_lab/windows_security.csv reportes_generados/reporte_windows_csirt.md
 
       - name: Subir reportes CSIRT generados como Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: reportes-csirt-lab1
           path: reportes_generados/
