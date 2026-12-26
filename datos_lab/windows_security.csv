@@ -10,3 +10,4 @@ Timestamp,Computer,EventID,Account,IpAddress,Details
 2026-12-25T10:14:15Z,DC-WIN-LAB01,4624,soporte_ti,203.0.113.77,LogonType 10 RDP - Inicio de sesion exitoso tras multiples fallos
 2026-12-25T10:16:40Z,DC-WIN-LAB01,4720,svc_backup_oculto,203.0.113.77,Cuenta local creada por soporte_ti sin ticket asociado
 2026-12-25T10:18:02Z,DC-WIN-LAB01,7045,SysHealthCheck,203.0.113.77,Binario sospechoso C:\Users\Public\health_svc.exe configurado como AutoStart
+2026-12-25T10:25:00Z,DC-WIN-LAB01,4720,usuario_oculto_test,203.0.113.77,Cuenta creada en prueba practica de laboratorio
