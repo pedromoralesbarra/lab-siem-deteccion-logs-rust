@@ -1,0 +1,48 @@
+name: CI de Seguridad y Pruebas del Lab SIEM (Rust)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar-y-auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Rust estable con clippy y rustfmt
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+
+      - name: Cache Rust
+        uses: Swatinem/rust-cache@v2
+
+      - name: Analisis estatico de seguridad y calidad (Clippy estricto)
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Ejecutar pruebas unitarias de reglas de deteccion
+        run: cargo test
+
+      - name: Auditoria de vulnerabilidades en dependencias (cargo-audit)
+        uses: rustsec/audit-check@v2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Ejecutar Lab sobre logs de Linux y Windows (generar reportes CSIRT)
+        run: |
+          cargo run -- datos_lab/linux_auth.log reportes_generados/reporte_linux_csirt.md
+          cargo run -- datos_lab/windows_security.csv reportes_generados/reporte_windows_csirt.md
+
+      - name: Subir reportes CSIRT generados como Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: reportes-csirt-lab1
+          path: reportes_generados/
