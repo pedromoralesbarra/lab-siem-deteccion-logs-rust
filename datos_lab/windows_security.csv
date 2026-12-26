@@ -1,0 +1,12 @@
+Timestamp,Computer,EventID,Account,IpAddress,Details
+2026-12-25T08:00:12Z,WIN-LAB01,4624,j.perez,192.0.2.25,LogonType 2 Interactive - Inicio de sesion normal
+2026-12-25T08:30:05Z,WIN-LAB01,4625,j.perez,192.0.2.25,Error de clave puntual (falso positivo normal)
+2026-12-25T08:30:18Z,WIN-LAB01,4624,j.perez,192.0.2.25,LogonType 2 Interactive - Reintento exitoso normal
+2026-12-25T10:14:01Z,DC-WIN-LAB01,4625,Administrator,203.0.113.77,LogonType 10 RDP - Unknown user name or bad password
+2026-12-25T10:14:03Z,DC-WIN-LAB01,4625,Administrator,203.0.113.77,LogonType 10 RDP - Unknown user name or bad password
+2026-12-25T10:14:05Z,DC-WIN-LAB01,4625,soporte_ti,203.0.113.77,LogonType 10 RDP - Unknown user name or bad password
+2026-12-25T10:14:07Z,DC-WIN-LAB01,4625,soporte_ti,203.0.113.77,LogonType 10 RDP - Unknown user name or bad password
+2026-12-25T10:14:09Z,DC-WIN-LAB01,4625,soporte_ti,203.0.113.77,LogonType 10 RDP - Unknown user name or bad password
+2026-12-25T10:14:15Z,DC-WIN-LAB01,4624,soporte_ti,203.0.113.77,LogonType 10 RDP - Inicio de sesion exitoso tras multiples fallos
+2026-12-25T10:16:40Z,DC-WIN-LAB01,4720,svc_backup_oculto,203.0.113.77,Cuenta local creada por soporte_ti sin ticket asociado
+2026-12-25T10:18:02Z,DC-WIN-LAB01,7045,SysHealthCheck,203.0.113.77,Binario sospechoso C:\Users\Public\health_svc.exe configurado como AutoStart
