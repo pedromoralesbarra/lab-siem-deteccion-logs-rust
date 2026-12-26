@@ -1,0 +1,8 @@
+[package]
+name = "lab-siem-deteccion-logs"
+version = "0.1.0"
+edition = "2021"
+description = "Laboratorio defensivo Blue Team / CSIRT en Rust: correlacion de logs Linux/Windows, hash SHA-256 de evidencia y mapeo MITRE ATT&CK"
+
+[dependencies]
+sha2 = "0.10"
